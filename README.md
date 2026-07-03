@@ -1,6 +1,6 @@
-# HackerRank Orchestrate
+# Hackerrank MultiModal Agent
 
-Starter repository for the **HackerRank Orchestrate** 24-hour hackathon.
+Repository for the **Hackerrank MultiModal Agent** project.
 
 Build a system that verifies visual evidence for damage claims across three object types: **cars**, **laptops**, and **packages**.
 
@@ -102,8 +102,8 @@ Suggested conventions:
 Clone this repository:
 
 ```bash
-git clone git@github.com:interviewstreet/hackerrank-orchestrate-june26.git
-cd hackerrank-orchestrate-june26
+git clone https://github.com/Srashticodes/Hackerrank_MultiModal_Agent.git
+cd Hackerrank_MultiModal_Agent
 ```
 
 You are free to use any language or runtime. Python, JavaScript, and TypeScript are all reasonable choices.

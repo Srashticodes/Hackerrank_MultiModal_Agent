@@ -1,0 +1,20 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output and Dataset
+dataset/
+output.csv
+code.zip
+
+# Logs
+*.log
+log.txt
